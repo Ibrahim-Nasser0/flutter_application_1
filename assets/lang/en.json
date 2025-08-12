@@ -1,0 +1,33 @@
+{
+  "appTitle": "Shopping App",
+  "welcomeMessage": "Welcome to Our Store",
+  "signUp": "Sign Up",
+  "signIn": "Sign In",
+  "ourProducts": "Our Products",
+  "hotOffers": "Hot Offers",
+  "itemAdded": "Item added to the cart",
+
+  "signInSuccess":"SignIn Success",
+  "signInFailed": "SignIn Failed",
+  "signUpSuccess": "SignUp Success",
+  "signUpFailed": "SignUp Failed",
+
+  "fullName": "Full Name",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+
+  "products": {
+    "smartWatch": "Smart Watch",
+    "headphones": "Headphones",
+    "shoes": "Shoes",
+    "backpack": "Backpack"
+  },
+  "offers": {
+    "smartWatchOffer": "Special offer on Smart Watch",
+    "headphonesOffer": "Discount on Headphones",
+    "shoesOffer": "Buy 1 Get 1 Free Shoes",
+    "backpackOffer": "50% off on Backpacks",
+    "accessoriesOffer": "Hot Deal on Accessories"
+  }
+}

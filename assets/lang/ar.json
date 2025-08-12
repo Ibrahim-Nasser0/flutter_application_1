@@ -1,0 +1,33 @@
+{
+  "appTitle": "تطبيق التسوق",
+  "welcomeMessage": "مرحبًا بك في متجرنا",
+  "signUp": "إنشاء حساب",
+  "signIn": "تسجيل الدخول",
+  "ourProducts": "منتجاتنا",
+  "hotOffers": "العروض المميزة",
+  "itemAdded": "تمت إضافة المنتج إلى السلة",
+
+  "signInSuccess": "تم تسجيل الدخول بنجاح",
+  "signInFailed": "فشل تسجيل الدخول",
+  "signUpSuccess": "تم إنشاء الحساب بنجاح",
+  "signUpFailed": "فشل إنشاء الحساب",
+
+  "fullName": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+
+  "products": {
+    "smartWatch": "ساعة ذكية",
+    "headphones": "سماعات رأس",
+    "shoes": "أحذية",
+    "backpack": "حقيبة ظهر"
+  },
+  "offers": {
+    "smartWatchOffer": "عرض خاص على الساعة الذكية",
+    "headphonesOffer": "خصم على السماعات",
+    "shoesOffer": "اشترِ 1 واحصل على 1 مجانًا للأحذية",
+    "backpackOffer": "خصم 50% على حقائب الظهر",
+    "accessoriesOffer": "صفقة مميزة على الإكسسوارات"
+  }
+}
